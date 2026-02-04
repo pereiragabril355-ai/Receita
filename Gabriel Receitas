@@ -1,0 +1,98 @@
+<!DOCTYPE html><html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Receitas Delícia</title>
+  <meta name="description" content="Site de receitas fáceis, rápidas e deliciosas para o dia a dia." />
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #fff7ed;
+      color: #1f2933;
+    }
+    header {
+      background: #f97316;
+      padding: 16px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header h1 {
+      margin: 0;
+      color: #ffffff;
+      font-size: 22px;
+    }
+    nav a {
+      color: #fff;
+      margin-left: 16px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 14px;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .hero {
+      padding: 60px 20px;
+      text-align: center;
+      background: #ffedd5;
+    }
+    .hero h2 {
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+    .hero p {
+      max-width: 500px;
+      margin: auto;
+      color: #4b5563;
+    }
+    section {
+      padding: 50px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    section h3 {
+      color: #f97316;
+      margin-bottom: 20px;
+      font-size: 24px;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #ffffff;
+      border-radius: 10px;
+      padding: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    }
+    .card h4 {
+      margin-top: 0;
+      color: #ea580c;
+    }
+    .card ul {
+      padding-left: 18px;
+    }
+    footer {
+      background: #f97316;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body><header>
+  <h1>Receitas Delícia 🍰</h1>
+  <nav>
+    <a href="#inicio">Início</a>
+    <a href="#receitas">Receitas</a>
+    <a href="#contato">Contato</a>
+  </nav>
+</header><div class="hero" id="inicio">
+  <h2>Receitas fáceis e gostosas</h2>
+  <p>Aprenda receitas simples para o dia a dia, feitas com ingredientes que você tem em casa.</p>
+</div><section id="receitas">
+  <h3>Receitas populares</h3>
